@@ -1,0 +1,9 @@
+scikit-learn
+nltk
+streamlit
+matplotlib
+requests
+beautifulsoup4
+google-api-python-client
+selenium
+webdriver-manager
